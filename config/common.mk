@@ -139,6 +139,11 @@ PRODUCT_RESTRICT_VENDOR_FILES := false
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.input.video_enabled=false
 
+# AxSandbox & AppLocker
+PRODUCT_PACKAGES += \
+    AxSandbox \
+    AppLocker
+
 # Hide IME navbar
 PRODUCT_PACKAGES += \
     KeyboardNoNavigationBar
